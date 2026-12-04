@@ -1,27 +1,27 @@
 ---
-date: '2026-07-20'
-description: Dowiedz się, jak konwertować docx na html i ładować dokumenty Word w
-  Javie przy użyciu GroupDocs.Editor, edytować docx oraz wyodrębniać HTML z plików
-  Word.
+date: '2026-12-04'
+description: Dowiedz się, jak wczytać docx i przekonwertować go na HTML w Java przy
+  użyciu GroupDocs.Editor, edytować pliki docx oraz wyodrębnić HTML z dokumentów Word.
+images:
+- /java/document-editing/java-document-editing-groupdocs-editor-guide/og-image.png
 keywords:
-- convert docx to html
-- extract html from word
+- how to load docx
+- docx to html java
 - edit docx java
-- edit word document java
-- read word file java
-- load docx java
-lastmod: '2026-07-20'
-og_description: Konwertuj DOCX na HTML w Javie przy użyciu GroupDocs.Editor. Ten przewodnik
-  przeprowadzi Cię przez ładowanie plików Word, edytowanie treści, wyodrębnianie osadzonego
-  HTML oraz efektywne obsługiwanie dużych dokumentów.
+- extract html from word
+- read docx file java
+lastmod: '2026-12-04'
+og_description: Jak wczytać docx i przekonwertować go na HTML w Java przy użyciu GroupDocs.Editor.
+  Ten przewodnik prowadzi Cię przez wczytywanie, edytowanie i wyodrębnianie HTML dla
+  płynnej integracji webowej.
 og_image_alt: 'Developer guide: Convert DOCX to HTML in Java with GroupDocs.Editor'
-og_title: Konwertuj DOCX na HTML w Javie z GroupDocs.Editor
+og_title: Jak wczytać docx i przekonwertować na HTML w Java
 schemas:
 - author: GroupDocs
-  dateModified: '2026-07-20'
-  description: Learn how to convert docx to html and load word documents in Java using
-    GroupDocs.Editor, edit docx, and extract HTML from Word files.
-  headline: Convert DOCX to HTML in Java with GroupDocs.Editor
+  dateModified: '2026-12-04'
+  description: Learn how to load docx and convert it to HTML in Java using GroupDocs.Editor,
+    edit docx files, and extract HTML from Word documents.
+  headline: How to load docx and convert to HTML in Java
   type: TechArticle
 - questions:
   - answer: Use `Editor` together with `WordProcessingLoadOptions`.
@@ -42,42 +42,37 @@ tags:
 - Java document editing
 - Word document Java
 - edit docx java
-title: Konwertuj DOCX na HTML w Javie z GroupDocs.Editor
+title: Jak szybko wczytać docx i przekonwertować go na HTML w Java
 type: docs
 url: /pl/java/document-editing/java-document-editing-groupdocs-editor-guide/
 weight: 1
 ---
 
-# Konwertowanie DOCX do HTML w Javie z GroupDocs.Editor
+# Jak szybko wczytać plik docx i przekonwertować go na HTML w Javie
 
-Konwertowanie DOCX do HTML jest częstym wymaganiem przy integrowaniu treści Microsoft Word w aplikacjach internetowych. Jeśli tworzysz system zarządzania treścią oparty na Javie, edytor online lub zautomatyzowany potok raportowania, efektywne ładowanie plików Word jest kluczowe dla płynnego przepływu pracy. W tym samouczku przeprowadzimy Cię przez cały proces ładowania dokumentu Word przy użyciu GroupDocs.Editor, edycji jego zawartości, konwertowania docx do html oraz wyodrębniania osadzonego HTML dla bezproblemowej integracji webowej.
+Wczytanie pliku DOCX i przekształcenie go w HTML jest powszechną potrzebą, gdy chcesz wyświetlić zawartość Worda na stronie internetowej lub w systemie zarządzania treścią. W tym przewodniku dowiesz się **jak wczytać docx** przy użyciu GroupDocs.Editor dla Javy, w razie potrzeby edytować dokument oraz wyodrębnić czysty HTML, który można osadzić bezpośrednio w witrynie. Kroki obejmują wszystko, od konfiguracji Maven po obsługę dużych plików, dzięki czemu możesz zintegrować rozwiązanie z dowolną aplikacją opartą na Javie.
 
 ## Szybkie odpowiedzi
-- **Jaki jest najprostszy sposób na załadowanie dokumentu Word w Javie?** Use `Editor` together with `WordProcessingLoadOptions`.
-- **Czy mogę konwertować docx do html przy użyciu tej samej biblioteki?** Yes – call `EditableDocument.getEmbeddedHtml()` after opening the document.
-- **Czy potrzebuję licencji do rozwoju?** A free trial works for testing; a permanent license is required for production.
-- **Jaką wersję Javy obsługuje?** JDK 8 or later.
-- **Czy Maven jest preferowaną metodą instalacji?** Maven provides the simplest dependency management, but direct JAR download is also supported.
+- **Jaki jest najprostszy sposób wczytania dokumentu Word w Javie?** Użyj `Editor` razem z `WordProcessingLoadOptions`.
+- **Czy mogę przekonwertować docx na html przy użyciu tej samej biblioteki?** Tak – wywołaj `EditableDocument.getEmbeddedHtml()` po otwarciu dokumentu.
+- **Czy potrzebna jest licencja do rozwoju?** Darmowa wersja próbna działa do testów; stała licencja jest wymagana w produkcji.
+- **Która wersja Javy jest wspierana?** JDK 8 lub nowszy.
+- **Czy Maven jest preferowaną metodą instalacji?** Maven zapewnia najprostsze zarządzanie zależnościami, ale bezpośrednie pobranie JAR‑a jest również obsługiwane.
 
-## Co oznacza „how to load word” w kontekście Javy?
-Ładowanie dokumentu Word oznacza otwarcie pliku .docx lub .doc w pamięci, aby móc odczytać, edytować lub konwertować jego zawartość. GroupDocs.Editor abstrahuje niskopoziomowe parsowanie i udostępnia wysokopoziomowe API do pracy z dokumentem jako obiektem edytowalnym. Ten proces tworzy obiekt EditableDocument, który można dalej manipulować lub konwertować w razie potrzeby.
+## Co oznacza „jak wczytać word” w kontekście Javy?
+Wczytanie dokumentu Word oznacza otwarcie pliku .docx lub .doc w pamięci, aby móc odczytać, edytować lub przekonwertować jego zawartość. GroupDocs.Editor abstrahuje niskopoziomowe parsowanie i udostępnia wysokopoziomowe API do pracy z dokumentem jako obiektem edytowalnym. Ten proces tworzy obiekt EditableDocument, który może być dalej manipulowany lub konwertowany w razie potrzeby.
 
 ## Dlaczego warto używać GroupDocs.Editor dla Javy?
-GroupDocs.Editor for Java provides a comprehensive set of features that simplify document handling, allowing developers to edit, convert, and extract content without relying on Microsoft Office. It delivers high fidelity rendering, supports password‑protected files, and integrates easily with existing Java applications.
-
-- **Full‑featured editing** – modify text, images, tables, and more without losing formatting.  
-- **HTML extraction** – perfect for web‑based viewers or CMS integrations, enabling **convert docx to html** in a single call.  
-- **Robust format support** – handles DOCX, DOC, and password‑protected files.  
-- **Scalable performance** – optimized for large documents; it can process files up to 500 MB without loading the entire file into memory, and supports 30+ input and output formats.
+GroupDocs.Editor dla Javy obsługuje **ponad 30 formatów wejściowych i wyjściowych** i może przetwarzać pliki do **500 MB** bez ładowania całego pliku do pamięci sterty. Zapewnia wysokiej jakości renderowanie, obsługuje pliki chronione hasłem i działa na dowolnym środowisku Java 8+, co czyni go idealnym do automatyzacji dokumentów po stronie serwera.
 
 ## Wymagania wstępne
 
-- A compatible IDE (IntelliJ IDEA, Eclipse, or VS Code)  
-- JDK 8 or newer installed  
-- Basic Maven knowledge (or ability to add JARs manually)
+- Zainstalowane IntelliJ IDEA, Eclipse lub VS Code  
+- JDK 8 lub nowszy (zalecany JDK 11+ dla lepszej wydajności)  
+- Znajomość Maven lub możliwość ręcznego dodania plików JAR  
 
 ### Wymagane biblioteki i zależności
-To use GroupDocs.Editor for Java, include these libraries in your project. For Maven users, add the following to your `pom.xml` file:
+Aby używać GroupDocs.Editor dla Javy, dołącz te biblioteki do swojego projektu. Dla użytkowników Maven, dodaj poniższe do pliku `pom.xml`:
 
 ```xml
 <repositories>
@@ -97,21 +92,22 @@ To use GroupDocs.Editor for Java, include these libraries in your project. For M
 </dependencies>
 ```
 
-Możesz również znaleźć szczegóły repozytorium Maven na stronie [wydania GroupDocs.Editor dla Javy](https://releases.groupdocs.com/editor/java/). Alternatywnie, pobierz najnowszą wersję z [wydania GroupDocs.Editor dla Javy](https://releases.groupdocs.com/editor/java/).
+Możesz również znaleźć szczegóły repozytorium Maven na stronie [Wydania GroupDocs.Editor dla Javy](https://releases.groupdocs.com/editor/java/) . Alternatywnie, pobierz najnowszą wersję z [Wydania GroupDocs.Editor dla Javy](https://releases.groupdocs.com/editor/java/).
 
 ### Uzyskanie licencji
-Start with a free trial to test GroupDocs.Editor. For extended use, consider acquiring a temporary license through [GroupDocs](https://purchase.groupdocs.com/temporary-license). For production environments, a full license is recommended.
+Rozpocznij od darmowej wersji próbnej, aby przetestować GroupDocs.Editor. W przypadku dłuższego użytkowania rozważ uzyskanie tymczasowej licencji poprzez [GroupDocs](https://purchase.groupdocs.com/temporary-license). W środowiskach produkcyjnych zalecana jest pełna licencja.
 
 ## Jak skonfigurować GroupDocs.Editor dla Javy
 
 ### Instalacja za pomocą Maven
-Add the repository and dependency snippet shown above to your `pom.xml`. Maven will pull the latest binaries automatically.
+Dodaj repozytorium i fragment zależności pokazany powyżej do swojego `pom.xml`. Maven automatycznie pobierze najnowsze pliki binarne.
 
 ### Instalacja poprzez bezpośrednie pobranie
-If you prefer not to use Maven, navigate to [GroupDocs.Editor for Java releases](https://releases.groupdocs.com/editor/java/) and download the JAR files. Place them in your project’s `libs` folder and add them to the build path.
+Jeśli nie chcesz używać Maven, przejdź do [Wydania GroupDocs.Editor dla Javy](https://releases.groupdocs.com/editor/java/) i pobierz pliki JAR. Umieść je w folderze `libs` swojego projektu i dodaj do ścieżki kompilacji.
 
-### Podstawowa inicjalizacja (How to load word)
-`Editor` is the entry point class that provides methods for loading, editing, and converting Word documents. After the library is on the classpath, you can initialize the `Editor` class with a document path:
+### Podstawowa inicjalizacja (jak wczytać word)
+
+`Editor` jest klasą wejściową, która udostępnia metody do wczytywania, edytowania i konwertowania dokumentów Word. Po dodaniu biblioteki do classpath, możesz zainicjalizować klasę `Editor` z ścieżką do dokumentu:
 
 ```java
 import com.groupdocs.editor.Editor;
@@ -121,14 +117,14 @@ import com.groupdocs.editor.options.WordProcessingLoadOptions;
 editor = new Editor("YOUR_DOCUMENT_DIRECTORY/sample.docx", new WordProcessingLoadOptions());
 ```
 
-`WordProcessingLoadOptions` lets you specify passwords, encoding, and other parameters that influence **how to load word** files safely.
+`WordProcessingLoadOptions` pozwala określić hasła, kodowanie i inne parametry, które wpływają na **bezpieczne wczytywanie plików word**.
 
 ## Przewodnik implementacji
 
-### Ładowanie dokumentu Word z niestandardowymi opcjami (how to load word)
+### Wczytywanie dokumentu Word z niestandardowymi opcjami (jak wczytać word)
 
-**Step 1 – Create Load Options**  
-`WordProcessingLoadOptions` is a configuration object that defines how the document is parsed (e.g., password handling, encoding). Configure it to suit your scenario:
+**Krok 1 – Utwórz opcje wczytywania**  
+`WordProcessingLoadOptions` jest obiektem konfiguracyjnym definiującym sposób parsowania dokumentu (np. obsługa haseł, kodowanie). Skonfiguruj go zgodnie ze swoim scenariuszem:
 
 ```java
 import com.groupdocs.editor.options.WordProcessingLoadOptions;
@@ -137,8 +133,8 @@ import com.groupdocs.editor.options.WordProcessingLoadOptions;
 WordProcessingLoadOptions loadOptions = new WordProcessingLoadOptions();
 ```
 
-**Step 2 – Initialize the Editor**  
-Pass the load options when creating the `Editor` instance. The `Editor` class orchestrates the whole workflow.
+**Krok 2 – Zainicjalizuj edytor**  
+Przekaż opcje wczytywania przy tworzeniu instancji `Editor`. Klasa `Editor` koordynuje cały przepływ pracy.
 
 ```java
 import com.groupdocs.editor.Editor;
@@ -146,10 +142,12 @@ import com.groupdocs.editor.Editor;
 editor = new Editor("YOUR_DOCUMENT_DIRECTORY/sample.docx", loadOptions);
 ```
 
-### Edycja dokumentu i pobieranie osadzonej treści HTML (edit docx java, how to retrieve html)
+### Edytowanie dokumentu i pobieranie osadzonej treści HTML (edit docx java, how to retrieve html)
 
-**Step 3 – Open the Document for Editing**  
-`EditableDocument` is the in‑memory representation of a Word file that you can modify. Use the `edit()` method with `WordProcessingEditOptions` to get an editable representation:
+**Krok 3 – Otwórz dokument do edycji**  
+`EditableDocument` jest reprezentacją w pamięci pliku Word, którą możesz modyfikować.  
+`WordProcessingEditOptions` określa opcje edycji, takie jak włączenie śledzenia zmian, zachowanie oryginalnego formatowania oraz kontrola obsługi obrazów.  
+Użyj metody `edit()` z `WordProcessingEditOptions`, aby uzyskać edytowalną reprezentację:
 
 ```java
 import com.groupdocs.editor.EditableDocument;
@@ -158,87 +156,87 @@ import com.groupdocs.editor.options.WordProcessingEditOptions;
 EditableDocument document = editor.edit(new WordProcessingEditOptions());
 ```
 
-**Step 4 – Extract HTML (convert docx to html)**  
-`EditableDocument` provides the embedded HTML, which is Base64‑encoded for security. Retrieve it with `getEmbeddedHtml()`:
+**Krok 4 – Wyodrębnij HTML (convert docx to html)**  
+`EditableDocument` udostępnia osadzony HTML, który jest kodowany Base64 w celu zabezpieczenia. Pobierz go za pomocą `getEmbeddedHtml()`:
 
 ```java
 String embeddedHtmlContent = document.getEmbeddedHtml();
 ```
 
-You can now decode the Base64 string and embed the HTML into a web page, enabling **java document automation** workflows such as dynamic report generation. This is also the most straightforward way to **extract html from docx** without writing custom parsers.
+Teraz możesz zdekodować ciąg Base64 i osadzić HTML w stronie internetowej, umożliwiając przepływy pracy **java document automation**, takie jak dynamiczne generowanie raportów. To także najprostszy sposób na **wyodrębnienie html z docx** bez pisania własnych parserów.
 
 #### Wskazówki rozwiązywania problemów
-- Verify the file path is correct and the application has read permissions.  
-- If the document is password‑protected, set the password on `WordProcessingLoadOptions`.  
-- For very large files, monitor memory usage and consider streaming the output.  
+- Sprawdź, czy ścieżka do pliku jest poprawna i aplikacja ma uprawnienia do odczytu.  
+- Jeśli dokument jest chroniony hasłem, ustaw hasło w `WordProcessingLoadOptions`.  
+- W przypadku bardzo dużych plików monitoruj zużycie pamięci i rozważ strumieniowanie wyjścia.  
 
 ## Praktyczne zastosowania (java document automation)
 
-GroupDocs.Editor shines in real‑world scenarios:
+GroupDocs.Editor wyróżnia się w rzeczywistych scenariuszach:
 
-- **Automated Document Conversion** – Transform DOCX files into HTML for web publishing.  
-- **Content Management Systems** – Allow editors to upload a Word file, edit it in‑place, and store the resulting HTML.  
-- **Collaboration Platforms** – Enable users to share, edit, and view Word documents without leaving the application.  
+- **Automatyczna konwersja dokumentów** – Transformuj pliki DOCX na HTML do publikacji w sieci.  
+- **Systemy zarządzania treścią** – Pozwalają edytorom przesłać plik Word, edytować go w miejscu i przechowywać powstały HTML.  
+- **Platformy współpracy** – Umożliwiają użytkownikom udostępnianie, edytowanie i przeglądanie dokumentów Word bez opuszczania aplikacji.  
 
 ## Rozważania dotyczące wydajności
 
-- **Memory Management** – Large documents can consume significant heap space; tune JVM options accordingly.  
-- **Load Options Optimization** – Disable features you don’t need (e.g., image extraction) to speed up loading.  
-- **Garbage Collection** – Release `EditableDocument` references promptly after use.  
+- **Zarządzanie pamięcią** – Duże dokumenty mogą zużywać znaczną przestrzeń sterty; odpowiednio dostosuj opcje JVM.  
+- **Optymalizacja opcji wczytywania** – Wyłącz niepotrzebne funkcje (np. wyodrębnianie obrazów), aby przyspieszyć wczytywanie.  
+- **Garbage collection** – Zwolnij referencje do `EditableDocument` niezwłocznie po użyciu.  
 
 ## Typowe problemy i rozwiązania
 
-| Issue | Cause | Solution |
+| Problem | Przyczyna | Rozwiązanie |
 |-------|-------|----------|
-| `FileNotFoundException` | Wrong file path or missing read permission | Double‑check the absolute/relative path and ensure the process has filesystem access. |
-| `PasswordRequiredException` | Document is password‑protected but no password supplied | Set `loadOptions.setPassword("yourPassword")` before initializing `Editor`. |
-| Out‑of‑Memory for large DOCX | Loading entire document into heap | Increase `-Xmx` JVM flag or process the document in chunks using streaming APIs. |
-| HTML appears garbled | Base64 not decoded before rendering | Use `java.util.Base64.getDecoder().decode(embeddedHtmlContent)` before injecting into the page. |
+| `FileNotFoundException` | Nieprawidłowa ścieżka do pliku lub brak uprawnień do odczytu | Sprawdź ponownie ścieżkę bezwzględną/względną i upewnij się, że proces ma dostęp do systemu plików. |
+| `PasswordRequiredException` | Dokument jest chroniony hasłem, ale nie podano hasła | Ustaw `loadOptions.setPassword("yourPassword")` przed inicjalizacją `Editor`. |
+| Out‑of‑Memory for large DOCX | Ładowanie całego dokumentu do pamięci sterty | Zwiększ flagę JVM `-Xmx` lub przetwarzaj dokument w częściach przy użyciu API strumieniowego. |
+| HTML appears garbled | Base64 nie został zdekodowany przed renderowaniem | Użyj `java.util.Base64.getDecoder().decode(embeddedHtmlContent)` przed wstawieniem do strony. |
 
-## Jak skonwertować DOCX do HTML?
+## Jak przekonwertować DOCX na HTML?
 
-Load your DOCX with `new Editor(new File("sample.docx"), loadOptions)`, call `editableDocument.getEmbeddedHtml()`, decode the Base64 string, and embed the result in your web page. This two‑step pattern handles tables, images, and styles automatically, delivering a faithful HTML representation without needing Microsoft Word on the server.
+Załaduj swój DOCX przy użyciu `new Editor(new File("sample.docx"), loadOptions)`, wywołaj `editableDocument.getEmbeddedHtml()`, zdekoduj ciąg Base64 i osadź wynik na swojej stronie internetowej. Ten dwustopniowy wzorzec obsługuje tabele, obrazy i style automatycznie, dostarczając wierną reprezentację HTML bez potrzeby Microsoft Word na serwerze.
 
 ## Najczęściej zadawane pytania (FAQ)
 
-**Q1: Czy GroupDocs.Editor jest kompatybilny ze wszystkimi formatami Word?**  
-A1: Yes, it supports DOCX, DOC, and many legacy formats. See the [API reference](https://reference.groupdocs.com/editor/java/) for details.
+**P1: Czy GroupDocs.Editor jest kompatybilny ze wszystkimi formatami Word?**  
+O1: Tak, obsługuje DOCX, DOC i wiele starszych formatów. Zobacz [referencję API](https://reference.groupdocs.com/editor/java/) po szczegóły.
 
-**Q2: Jak GroupDocs.Editor radzi sobie z dużymi dokumentami?**  
-A2: Performance depends on document size. Use optimized `LoadOptions` and monitor memory usage to maintain responsiveness; the library can process files up to 500 MB without full in‑memory loading.
+**P2: Jak GroupDocs.Editor radzi sobie z dużymi dokumentami?**  
+O2: Wydajność zależy od rozmiaru dokumentu. Używaj zoptymalizowanych `LoadOptions` i monitoruj zużycie pamięci, aby utrzymać responsywność; biblioteka może przetwarzać pliki do 500 MB bez pełnego ładowania do pamięci.
 
-**Q3: Czy mogę zintegrować GroupDocs.Editor z istniejącymi aplikacjami Java?**  
-A3: Absolutely. The library works with Maven, Gradle, or direct JAR inclusion, making integration straightforward.
+**P3: Czy mogę zintegrować GroupDocs.Editor z istniejącymi aplikacjami Java?**  
+O3: Oczywiście. Biblioteka działa z Maven, Gradle lub bezpośrednim dołączaniem JAR‑ów, co ułatwia integrację.
 
-**Q4: Jakie są wymagania systemowe dla uruchomienia GroupDocs.Editor?**  
-A4: A Java Development Kit (JDK) version 8 or later is required. Ensure your IDE and build tools are up‑to‑date.
+**P4: Jakie są wymagania systemowe dla uruchomienia GroupDocs.Editor?**  
+O4: Wymagany jest Java Development Kit (JDK) w wersji 8 lub nowszej. Upewnij się, że Twoje IDE i narzędzia budujące są aktualne.
 
-**Q5: Jak rozwiązać problemy z niepowodzeniami ładowania dokumentu?**  
-A5: Double‑check file paths, permissions, and any password settings in `LoadOptions`. Logging the exception stack trace often reveals the root cause.
+**P5: Jak rozwiązać problemy z niepowodzeniami wczytywania dokumentu?**  
+O5: Sprawdź ponownie ścieżki plików, uprawnienia oraz wszelkie ustawienia haseł w `LoadOptions`. Logowanie stosu wyjątków często ujawnia przyczynę.
 
-**Q6: Czy istnieje sposób, aby konwertować dokument Word bezpośrednio do HTML bez wyodrębniania osadzonego HTML?**  
-A6: Yes, you can use `WordProcessingEditOptions` together with `EditableDocument.save()` to generate an HTML file, but extracting the embedded HTML is usually faster for web scenarios.
+**P6: Czy istnieje sposób konwersji dokumentu Word bezpośrednio do HTML bez wyodrębniania osadzonego HTML?**  
+O6: Tak, możesz użyć `WordProcessingEditOptions` razem z `EditableDocument.save()`, aby wygenerować plik HTML, ale wyodrębnianie osadzonego HTML jest zazwyczaj szybsze w scenariuszach internetowych.
 
-**Q7: Czy GroupDocs.Editor obsługuje edycję tabel i obrazów w DOCX?**  
-A7: It does. The `EditableDocument` model gives you programmatic access to tables, images, headers, footers, and more.
+**P7: Czy GroupDocs.Editor obsługuje edycję tabel i obrazów w DOCX?**  
+O7: Tak. Model `EditableDocument` zapewnia programowy dostęp do tabel, obrazów, nagłówków, stopek i innych elementów.
 
-## Zakończenie
+## Podsumowanie
 
-You now have a complete, step‑by‑step view of **how to load word** documents in Java using GroupDocs.Editor, how to edit them, and how to **convert docx to html** for seamless web integration. By leveraging the library’s powerful API, you can automate document workflows, enrich CMS platforms, and deliver dynamic content with minimal effort.
+Masz teraz kompletny, krok po kroku przegląd **jak wczytać docx** w Javie przy użyciu GroupDocs.Editor, jak je edytować oraz jak **przekonwertować docx na html** dla płynnej integracji z siecią. Korzystając z potężnego API biblioteki, możesz automatyzować przepływy pracy dokumentów, wzbogacać platformy CMS i dostarczać dynamiczną treść przy minimalnym wysiłku.
 
-**Next Steps**
-- Experiment with different `WordProcessingEditOptions` to customize editing behavior.  
-- Explore the full [GroupDocs documentation](https://docs.groupdocs.com/editor/java/) for advanced features such as track changes, comments, and custom styling.  
-- Implement robust error handling and logging to make your automation production‑ready.
+**Kolejne kroki**
+- Eksperymentuj z różnymi `WordProcessingEditOptions`, aby dostosować zachowanie edycji.  
+- Przeglądaj pełną [dokumentację GroupDocs](https://docs.groupdocs.com/editor/java/) w celu poznania zaawansowanych funkcji, takich jak śledzenie zmian, komentarze i niestandardowe stylowanie.  
+- Wdroż solidną obsługę błędów i logowanie, aby Twoja automatyzacja była gotowa do produkcji.
 
 ---
 
-**Last Updated:** 2026-07-20  
-**Tested With:** GroupDocs.Editor 25.3 for Java  
-**Author:** GroupDocs
+**Ostatnia aktualizacja:** 2026-12-04  
+**Testowano z:** GroupDocs.Editor 25.3 for Java  
+**Autor:** GroupDocs
 
 ## Powiązane samouczki
 
-- [Load Word Document Java with GroupDocs.Editor – A Complete Guide](/editor/java/document-loading/load-word-document-groupdocs-editor-java/)
-- [How to Extract Resources from Word Docs – GroupDocs.Editor Java](/editor/java/word-processing-documents/edit-extract-resources-groupdocs-editor-java/)
-- [html to docx java – Convert HTML to DOCX with GroupDocs.Editor](/editor/java/document-saving/convert-html-docx-groupdocs-java-guide/)
+- [Wczytywanie dokumentu Word w Javie z GroupDocs.Editor – Kompletny przewodnik](/editor/java/document-loading/load-word-document-groupdocs-editor-java/)
+- [Jak wyodrębnić zasoby z dokumentów Word – GroupDocs.Editor Java](/editor/java/word-processing-documents/edit-extract-resources-groupdocs-editor-java/)
+- [html do docx java – Konwersja HTML do DOCX z GroupDocs.Editor](/editor/java/document-saving/convert-html-docx-groupdocs-java-guide/)
