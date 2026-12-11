@@ -1,20 +1,28 @@
 ---
-date: 2026-06-27
-description: Leer hoe u HTML uit Word‑documenten kunt extraheren, Excel en Markdown
-  naar HTML kunt converteren in Java, en bewerken via de browser kunt inschakelen
-  met GroupDocs.Editor.
+date: 2026-12-10
+description: Leer hoe je Word naar HTML kunt converteren met GroupDocs.Editor for
+  Java, ook Excel en Markdown naar HTML kunt converteren, en browser‑gebaseerde bewerking
+  mogelijk maakt.
 keywords:
+- convert word to html
+- save document as html
+- embed images in html
 - extract html from word
-- convert excel html java
-- convert markdown html java
-- edit word documents java
-- browser based editing java
+- convert excel to html
+- convert markdown to html
+lastmod: 2026-12-10
+og_description: Leer hoe je Word naar HTML kunt converteren met GroupDocs.Editor for
+  Java, ook Excel en Markdown naar HTML kunt converteren, en browser‑gebaseerde bewerking
+  mogelijk maakt.
+og_image_alt: Guide showing conversion of Word documents to HTML using GroupDocs.Editor
+  Java library
+og_title: Hoe Word naar HTML te converteren met GroupDocs.Editor for Java
 schemas:
 - author: GroupDocs
-  dateModified: '2026-06-27'
-  description: Learn how to extract HTML from Word documents, convert Excel and Markdown
-    to HTML in Java, and enable browser‑based editing with GroupDocs.Editor.
-  headline: Extract HTML from Word – GroupDocs.Editor Java Tutorial
+  dateModified: '2026-12-10'
+  description: Learn how to convert Word to HTML using GroupDocs.Editor for Java,
+    also convert Excel and Markdown to HTML, and enable browser‑based editing.
+  headline: How to convert Word to HTML with GroupDocs.Editor for Java
   type: TechArticle
 - questions:
   - answer: Yes. Provide the password when initializing the `Editor` instance; the
@@ -33,135 +41,124 @@ schemas:
       in the HTML, ensuring a single‑file output that displays correctly offline.
     question: How do I embed images that were originally in the Word document?
   type: FAQPage
-title: HTML extraheren uit Word – GroupDocs.Editor Java-tutorial
+tags:
+- convert word
+- GroupDocs.Editor
+- Java document processing
+- HTML conversion
+title: Hoe Word naar HTML te converteren met GroupDocs.Editor for Java
 type: docs
 url: /nl/java/document-editing/
 weight: 3
 ---
 
-# HTML uit Word extraheren – GroupDocs.Editor Java Tutorial
+# Converteer Word naar HTML met GroupDocs.Editor voor Java
 
-Als je **HTML uit Word moet extraheren** zodat het direct in een webbrowser kan worden weergegeven of bewerkt, ben je op de juiste plek. Deze hub verzamelt alle essentiële GroupDocs.Editor for Java‑tutorials die je stap voor stap begeleiden bij het laden, bewerken en opslaan van een breed scala aan bestandstypen — waaronder Word, Excel, Markdown en e‑mailberichten. Aan het einde van deze handleidingen kun je **document opslaan als HTML**, naadloos bewerkingsmogelijkheden integreren in je Java‑applicaties, en zelfs **formuliervelden bijwerken Java**‑gebaseerde documenten.
+Als je **Word naar HTML wilt converteren** zodat de inhoud direct in een browser kan worden weergegeven of bewerkt, ben je op de juiste gids terechtgekomen. Deze tutorial leidt je door het laden van een DOCX, het extraheren van schone HTML, en optioneel het verwerken van Excel- en Markdown‑bestanden — allemaal met GroupDocs.Editor voor Java. Aan het einde kun je het resultaat in elke webpagina insluiten, de opmaak behouden en zelfs de gegenereerde markup aanpassen.
 
 ## Snelle antwoorden
-- **Wat betekent “HTML uit Word extraheren”?** Het converteert een DOCX‑ of vergelijkbaar Word‑bestand naar schone, aan standaarden‑voldane HTML die browsers onmiddellijk kunnen weergeven.  
-- **Welke bibliotheek verwerkt de conversie?** GroupDocs.Editor for Java biedt een speciale API voor HTML‑extractie met hoge nauwkeurigheid.  
-- **Heb ik Microsoft Office geïnstalleerd nodig?** Nee, de conversie draait volledig op de server zonder Office‑afhankelijkheden.  
-- **Kan ik de HTML na extractie bewerken?** Absoluut – je kunt elke WYSIWYG‑editor zoals TinyMCE of CKEditor integreren.  
-- **Wordt de oorspronkelijke opmaak behouden?** Ja, lettertypen, tabellen, afbeeldingen en paginalay-out worden behouden met meer dan 95 % visuele nauwkeurigheid.
+- **Wat doet “convert Word to HTML”?** Het zet een DOCX‑bestand om in standards‑compliant HTML die browsers direct weergeven.  
+- **Welke bibliotheek voert de conversie uit?** GroupDocs.Editor voor Java biedt een speciale API voor high‑fidelity HTML‑extractie.  
+- **Heb ik Microsoft Office geïnstalleerd nodig?** Nee. De conversie draait volledig op de server zonder Office‑afhankelijkheden.  
+- **Kan ik de HTML na conversie bewerken?** Ja — je kunt de output aan editors zoals TinyMCE of CKEditor voeren voor bewerking in de browser.  
+- **Wordt de oorspronkelijke opmaak behouden?** Meer dan 95 % van lettertypen, tabellen, afbeeldingen en lay‑out wordt behouden, en afbeeldingen worden ingebed als Base64‑strings.
 
-## Hoe HTML uit Word extraheren met GroupDocs.Editor for Java?
+## Hoe HTML uit Word extraheren met GroupDocs.Editor voor Java?
 
-`Editor` is de hoofdklasse in GroupDocs.Editor die documenten laadt en bewerkt.  
-`getHtml()` retourneert de documentinhoud als een HTML‑string.
+De `Editor`‑klasse is de kerncomponent die documenten laadt, parseert en converteert. Laad je DOCX met `new Editor("file.docx")` en roep `getHtml()` aan – de methode retourneert een volledig gevormde HTML‑string in één enkele oproep. Deze aanpak geeft je een kant‑klaar pagina zonder tussenliggende bestanden te schrijven.
 
-Laad het bron‑Word‑bestand met `Editor` en roep `getHtml()` aan – die ene oproep retourneert een volledige HTML‑string die klaar is om te renderen. GroupDocs.Editor parseert het document, zet stijlen om naar CSS, embedt afbeeldingen als Base64, en behoudt complexe lay‑outs, zodat je in slechts twee regels code een kant‑klaar HTML‑pagina krijgt.
+`Editor` parseert de Word‑structuur, mappt stijlen naar CSS, embedt afbeeldingen als Base64, en behoudt complexe lay‑outs, waardoor een bijna identieke visuele weergave in de browser wordt geleverd.
 
-## Wat is GroupDocs.Editor for Java?
+## Wat is GroupDocs.Editor voor Java?
 
-GroupDocs.Editor for Java is een server‑side bibliotheek die het laden, bewerken en converteren van meer dan 60 documentformaten mogelijk maakt zonder Microsoft Office. De `Editor`‑klasse is het toegangspunt voor alle bewerkingen en biedt methoden zoals `edit()`, `save()` en `getHtml()`. Het ondersteunt zowel .NET‑ als Java‑omgevingen, levert weergave met hoge nauwkeurigheid, en bevat functies zoals wachtwoordbeveiliging, wijzigingen bijhouden en het verwerken van formuliervelden.
+GroupDocs.Editor voor Java is een server‑side bibliotheek die het laden, bewerken en converteren van **meer dan 60 documentformaten** zonder Microsoft Office mogelijk maakt. Het biedt methoden zoals `edit()`, `save()` en `getHtml()`, ondersteunt wachtwoord‑beveiligde bestanden, volgt wijzigingen en verwerkt formulier‑velden. De API werkt op elke Java‑runtime (Java 8+), en kan Word‑bestanden van 500 pagina’s verwerken in minder dan vijf seconden op typische serverhardware.
 
 ## Waarom naar HTML converteren?
 
-Documenten naar HTML converteren maakt universele toegang mogelijk op verschillende apparaten, elimineert de noodzaak voor propriëtaire viewers, en maakt naadloze integratie met web‑gebaseerde editors mogelijk. De gegenereerde markup behoudt de oorspronkelijke lay‑out, lettertypen, tabellen en afbeeldingen, en biedt een bijna identieke visuele ervaring terwijl ontwikkelaars volledige controle krijgen over styling en interactiviteit via standaard webtechnologieën.
+Documenten naar HTML converteren maakt ze universeel toegankelijk, verwijdert de noodzaak voor propriëtaire viewers, en maakt rijke web‑gebaseerde bewerking mogelijk. De gegenereerde markup behoudt de oorspronkelijke lay‑out, lettertypen, tabellen en afbeeldingen, waardoor je volledige controle hebt over styling en interactiviteit via standaard webtechnologieën.
 
-* **Cross‑platform toegankelijkheid** – HTML werkt in elke moderne browser zonder extra plug‑ins.  
-* **Rijke bewerkings‑UI** – Zodra een document in HTML is, kun je populaire WYSIWYG‑editors (TinyMCE, CKEditor, enz.) integreren zodat eindgebruikers de inhoud direct kunnen bewerken.  
-* **Stijl behouden** – GroupDocs.Editor behoudt lettertypen, tabellen, afbeeldingen en andere lay‑outelementen tijdens de conversie, zodat de visuele nauwkeurigheid hoog blijft (gemiddeld meer dan 95 %).
-
-## Beschikbare tutorials
-
-### [E‑mailbestanden bewerken met GroupDocs.Editor for Java: Een uitgebreide gids](./edit-email-files-groupdocs-java/)
-Leer hoe je e‑mailbestanden efficiënt kunt laden en bewerken met GroupDocs.Editor for Java. Deze gids behandelt installatie, laden, bewerken en opslaan van e‑maildocumenten.
-
-### [Documentbewerking implementeren in Java met GroupDocs.Editor: Een uitgebreide gids](./implement-document-editing-java-groupdocs-editor/)
-Leer hoe je GroupDocs.Editor for Java kunt gebruiken om documenten efficiënt te laden, bewerken en op te slaan. Beheers documentbeheer met wachtwoordbeveiliging en geavanceerde bewerkingsopties.
-
-### [Documentbewerking in Java masteren: Een uitgebreide gids voor GroupDocs.Editor](./groupdocs-editor-java-mastering-document-editing/)
-Leer hoe je verschillende documentformaten kunt laden, bewerken en opslaan met GroupDocs.Editor for Java. Ideaal voor het eenvoudig automatiseren van tekstbewerkings taken.
-
-### [Documentbewerking in Java masteren: Een uitgebreide gids voor GroupDocs.Editor voor Markdown‑bestanden](./master-document-editing-java-groupdocs-editor/)
-Leer hoe je Markdown‑documenten efficiënt kunt laden, bewerken en opslaan met GroupDocs.Editor for Java. Versnel je documentbewerkingsworkflow met deze uitgebreide tutorial.
-
-### [Documentbewerking in Java masteren: Een uitgebreide gids voor het gebruik van GroupDocs.Editor](./mastering-java-document-editing-groupdocs-editor/)
-Leer hoe je Word‑documenten programmatisch kunt bewerken met GroupDocs.Editor for Java. Deze gids behandelt het efficiënt laden, bewerken en opslaan van DOCX‑bestanden.
-
-### [Documentbewerking in Java masteren: GroupDocs.Editor‑gids voor Word‑ en Excel‑bestanden](./java-groupdocs-editor-master-document-editing/)
-Leer hoe je Word‑ en Excel‑documenten kunt laden, bewerken en opslaan met GroupDocs.Editor via deze uitgebreide gids. Verhoog je documentbewerkingsmogelijkheden in Java.
-
-### [Documentbewerking met GroupDocs.Editor Java: Een uitgebreide tutorial voor tekstverwerking](./groupdocs-editor-java-word-document-editing-tutorial/)
-Leer hoe je Word‑documenten programmatisch kunt bewerken met GroupDocs.Editor Java. Deze gids behandelt initialisatie, bewerking en opslaan als HTML.
-
-### [Documentbewerking met GroupDocs.Editor for Java: Een uitgebreide gids](./master-document-editing-groupdocs-editor-java/)
-Leer hoe je efficiënt Word‑documenten kunt maken en bewerken met GroupDocs.Editor for Java. Deze gids behandelt installatie, bewerkingstechnieken, resource‑extractie en meer.
-
-### [Java‑documentbewerking masteren: Formuliervelden laden & bewerken in Word‑bestanden met GroupDocs.Editor for Java](./java-document-editing-groupdocs-editor-tutorial/)
-Leer hoe je GroupDocs.Editor for Java kunt gebruiken om formuliervelden in Word‑documenten efficiënt te laden en bewerken. Verbeter je documentautomatiseringsworkflows met deze uitgebreide tutorial.
-
-### [Java‑documentbewerking masteren: Een volledige gids](./java-document-editing-groupdocs-editor-guide/)
-Leer hoe je GroupDocs.Editor kunt gebruiken voor naadloze documentbewerking in Java, inclusief het laden, bewerken en ophalen van HTML van Word‑documenten.
+* **Cross‑platform toegankelijkheid** – HTML werkt in elke moderne browser zonder plug‑ins.  
+* **Rijke bewerkings‑UI** – Plug WYSIWYG‑editors (TinyMCE, CKEditor, enz.) in om gebruikers direct de inhoud te laten bewerken.  
+* **Hoge visuele getrouwheid** – GroupDocs.Editor behoudt lettertypen, tabellen, afbeeldingen en paginalay‑out met **95 %+** nauwkeurigheid gemiddeld.  
 
 ## Hoe Excel naar HTML converteren in Java? (Secundaire zoekterm)
 
-`Editor` laadt het Excel‑bestand en biedt conversiemethoden.  
-`getHtml()` extraheert de geladen spreadsheet als HTML.
-
-GroupDocs.Editor converteert Excel‑spreadsheets naar HTML door elk blad weer te geven als een HTML‑tabel, terwijl celstijlen, formules en ingesloten grafieken behouden blijven. Roep `editor.getHtml()` aan na het laden van een `.xlsx`‑bestand, en de bibliotheek retourneert een volledig gestylede HTML‑pagina klaar voor weergave in de browser.
+De `Editor`‑klasse kan ook spreadsheet‑bestanden laden. Na het openen van een `.xlsx` met `new Editor("file.xlsx")`, roep `getHtml()` aan om een HTML‑tabel te ontvangen die elk werkblad weergeeft, inclusief celstijlen, formules en ingesloten grafieken. Deze enkele oproep produceert een volledig gestylede HTML‑pagina klaar voor weergave in de browser, waardoor handmatig cel‑voor‑cel renderen overbodig wordt.
 
 ## Hoe Markdown naar HTML converteren in Java? (Secundaire zoekterm)
 
-`Editor` laadt het Markdown‑bestand en bereidt het voor op conversie.  
-`getHtml()` retourneert de gerenderde Markdown als HTML.
-
-De bibliotheek parseert Markdown‑bestanden, zet koppen, lijsten en code‑blokken om naar semantische HTML, en reinigt de output automatisch. Gebruik `editor.getHtml()` op een `.md`‑bestand om schone HTML te verkrijgen die direct in een webeditor kan worden ingevoerd. Het ondersteunt ook GitHub‑flavored extensies zoals tabellen en takenlijsten, waardoor een volledige conversie van moderne Markdown‑functies wordt gegarandeerd.
+Wanneer je een `.md`‑bestand aan `Editor` doorgeeft, parseert de bibliotheek de Markdown‑syntaxis en levert schone HTML via `getHtml()`. Het ondersteunt GitHub‑flavored extensies zoals tabellen, takenlijsten en fenced code blocks, en sanitiseert automatisch het resultaat om XSS‑aanvallen te voorkomen. De conversie wordt uitgevoerd in één regel code, waardoor het ideaal is voor static‑site generators of web‑gebaseerde editors.
 
 ## Veelvoorkomende gebruikssituaties
 
-* Een web‑gebaseerde contracteditor bouwen waarbij gebruikers een DOCX uploaden, online bewerken en de bijgewerkte versie downloaden.  
-* Documentpreviewfunctionaliteit integreren in een Java‑gebaseerd portaal, waarbij de preview als HTML wordt gerenderd voor snelle laadtijd.  
-* Automatiseren van het extraheren van formuliergegevens uit Word‑templates en vervolgens **formuliervelden bijwerken Java** code‑matig vóór opnieuw opslaan.  
+* Een web‑gebaseerde contracteditor bouwen waarbij gebruikers een DOCX uploaden, deze online bewerken en de bijgewerkte versie downloaden.  
+* Snelle document‑preview functionaliteit integreren in een Java‑portaal, waarbij de preview als HTML wordt gerenderd voor directe laadtijd.  
+* Extractie en bijwerking van formulierdata uit Word‑templates automatiseren, en vervolgens **document opslaan als html** voor downstream verwerking.  
 
 ## Aanvullende bronnen
 
-- [GroupDocs.Editor for Java Documentatie](https://docs.groupdocs.com/editor/java/)
-- [GroupDocs.Editor for Java API‑referentie](https://reference.groupdocs.com/editor/java/)
-- [GroupDocs.Editor for Java downloaden](https://releases.groupdocs.com/editor/java/)
+- [GroupDocs.Editor for Java Documentation](https://docs.groupdocs.com/editor/java/)
+- [GroupDocs.Editor for Java API Reference](https://reference.groupdocs.com/editor/java/)
+- [Download GroupDocs.Editor for Java](https://releases.groupdocs.com/editor/java/)
 - [GroupDocs.Editor Forum](https://forum.groupdocs.com/c/editor)
-- [Gratis ondersteuning](https://forum.groupdocs.com/)
-- [Tijdelijke licentie](https://purchase.groupdocs.com/temporary-license/)
+- [Free Support](https://forum.groupdocs.com/)
+- [Temporary License](https://purchase.groupdocs.com/temporary-license/)
 
----
+## Beschikbare tutorials
 
-**Laatst bijgewerkt:** 2026-06-27  
-**Getest met:** GroupDocs.Editor for Java latest release  
-**Auteur:** GroupDocs  
+### [Hoe e‑mailbestanden te bewerken met GroupDocs.Editor voor Java&#58; Een uitgebreide gids](./edit-email-files-groupdocs-java/)
+Leer hoe je efficiënt e‑mailbestanden kunt laden en bewerken met GroupDocs.Editor voor Java. Deze gids behandelt setup, laden, bewerken en opslaan van e‑maildocumenten.
+
+### [Implement Document Editing in Java Using GroupDocs.Editor&#58; A Comprehensive Guide](./implement-document-editing-java-groupdocs-editor/)
+Learn how to use GroupDocs.Editor for Java to load, edit, and save documents efficiently. Master document management with password protection and advanced editing options.
+
+### [Master Document Editing in Java&#58; A Comprehensive Guide to GroupDocs.Editor](./groupdocs-editor-java-mastering-document-editing/)
+Learn how to load, edit, and save various document formats using GroupDocs.Editor for Java. Ideal for automating text editing tasks with ease.
+
+### [Master Document Editing in Java&#58; A Comprehensive Guide to GroupDocs.Editor for Markdown Files](./master-document-editing-java-groupdocs-editor/)
+Learn how to efficiently load, edit, and save Markdown documents using GroupDocs.Editor for Java. Streamline your document editing workflow with this comprehensive tutorial.
+
+### [Master Document Editing in Java&#58; A Comprehensive Guide to Using GroupDocs.Editor](./mastering-java-document-editing-groupdocs-editor/)
+Learn how to edit Word documents programmatically with GroupDocs.Editor for Java. This guide covers loading, editing, and saving DOCX files efficiently.
+
+### [Master Document Editing in Java&#58; GroupDocs.Editor Guide for Word & Excel Files](./java-groupdocs-editor-master-document-editing/)
+Learn how to load, edit, and save Word and Excel documents using GroupDocs.Editor with this comprehensive guide. Elevate your document editing capabilities in Java.
+
+### [Master Document Editing with GroupDocs.Editor Java&#58; A Comprehensive Tutorial for Word Processing](./groupdocs-editor-java-word-document-editing-tutorial/)
+Learn how to edit Word documents programmatically using GroupDocs.Editor Java. This guide covers initialization, editing, and saving as HTML.
+
+### [Master Document Editing with GroupDocs.Editor for Java&#58; A Comprehensive Guide](./master-document-editing-groupdocs-editor-java/)
+Learn how to efficiently create and edit Word documents using GroupDocs.Editor for Java. This guide covers setup, editing techniques, resource extraction, and more.
+
+### [Master Java Document Editing&#58; Load & Edit Form Fields in Word Files Using GroupDocs.Editor for Java](./java-document-editing-groupdocs-editor-tutorial/)
+Learn how to use GroupDocs.Editor for Java to load and edit form fields in Word documents efficiently. Enhance your document automation workflows with this comprehensive tutorial.
+
+### [Mastering Java Document Editing with GroupDocs.Editor&#58; A Complete Guide](./java-document-editing-groupdocs-editor-guide/)
+Learn how to use GroupDocs.Editor for seamless document editing in Java, including loading, editing, and HTML retrieval of Word documents.
 
 ## Veelgestelde vragen
 
-**Q: Kan ik HTML extraheren uit een met wachtwoord beveiligd Word‑bestand?**  
-A: Ja. Geef het wachtwoord op bij het initialiseren van de `Editor`‑instantie; de bibliotheek zal het document veilig ontsleutelen en converteren.
+**Q: Kan ik HTML extraheren uit een wachtwoord‑beveiligd Word‑bestand?**  
+A: Ja. Geef het wachtwoord op bij het initialiseren van de `Editor`‑instance; de bibliotheek zal het document veilig ontsleutelen en converteren.
 
-**Q: Ondersteunt de conversie grote documenten (bijv. 500+ pagina's)?**  
-A: Absoluut. GroupDocs.Editor streamt de inhoud en kan bestanden van meerdere honderden pagina's verwerken zonder het volledige bestand in het geheugen te laden.
+**Q: Ondersteunt de conversie grote documenten (bijv. 500+ pagina’s)?**  
+A: Absoluut. GroupDocs.Editor streamt de inhoud en kan bestanden van honderden pagina’s verwerken zonder het volledige bestand in het geheugen te laden.
 
 **Q: Welke browsers zijn compatibel met de gegenereerde HTML?**  
-A: De output volgt de HTML5‑standaarden, dus hij werkt in Chrome, Edge, Firefox, Safari en elke moderne mobiele browser.
+A: De output volgt HTML5‑standaarden, dus hij werkt in Chrome, Edge, Firefox, Safari en elke moderne mobiele browser.
 
-**Q: Is het mogelijk om de CSS van de gegenereerde HTML aan te passen?**  
-A: Ja. Je kunt een aangepast `HtmlExportOptions`‑object leveren om stylesheets, inline CSS of externe referenties te wijzigen.
+**Q: Is het mogelijk de CSS van de gegenereerde HTML aan te passen?**  
+A: Ja. Je kunt een aangepast `HtmlExportOptions`‑object leveren om stijlbladen, inline CSS of externe referenties te wijzigen.
 
 **Q: Hoe embed ik afbeeldingen die oorspronkelijk in het Word‑document stonden?**  
 A: Afbeeldingen worden automatisch omgezet naar Base64‑strings en direct in de HTML ingebed, waardoor een enkel‑bestand output ontstaat die offline correct wordt weergegeven.
 
----
-
-**Vertrouwenssignalen**  
-- **Laatst bijgewerkt:** 2026-06-27  
-- **Getest met:** GroupDocs.Editor for Java latest release  
-- **Auteur:** GroupDocs
+**Last Updated:** 2026-12-10  
+**Tested With:** GroupDocs.Editor for Java latest release  
+**Author:** GroupDocs  
 
 ## Gerelateerde tutorials
 
-- [Word‑document laden Java met GroupDocs.Editor – Een volledige gids](/editor/java/document-loading/load-word-document-groupdocs-editor-java/)
-- [Resources uit Word‑docs extraheren – GroupDocs.Editor Java](/editor/java/word-processing-documents/edit-extract-resources-groupdocs-editor-java/)
-- [Word‑document bewerken Java met GroupDocs.Editor – Gids](/editor/java/word-processing-documents/groupdocs-editor-java-edit-word-docs-efficiently/)
+- [Load Word Document Java with GroupDocs.Editor – A Complete Guide](/editor/java/document-loading/load-word-document-groupdocs-editor-java/)
+- [How to Extract Resources from Word Docs – GroupDocs.Editor Java](/editor/java/word-processing-documents/edit-extract-resources-groupdocs-editor-java/)
+- [Edit Word Document Java Using GroupDocs.Editor – Guide](/editor/java/word-processing-documents/groupdocs-editor-java-edit-word-docs-efficiently/)
