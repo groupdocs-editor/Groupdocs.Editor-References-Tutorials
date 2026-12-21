@@ -1,6 +1,6 @@
 ---
 additionalTitle: GroupDocs API References | Document Editing Solutions
-date: 2026-10-22
+date: 2026-12-21
 description: Discover the GroupDocs.Editor API, a leading document editing API for
   .NET & Java that enables fast PDF conversion, Word editing, and secure processing.
 is_root: true
@@ -10,20 +10,20 @@ keywords:
 - convert PDF
 - .NET document editing
 - Java document editing
-lastmod: 2026-10-22
+lastmod: 2026-12-21
 linktitle: GroupDocs.Editor Tutorials & Documentation
 og_description: GroupDocs.Editor API enables high‑fidelity document editing, conversion,
-  and secure processing for .NET and Java developers, supporting 40+ formats and fast
-  500‑page document handling.
+  and secure processing for .NET and Java developers, supporting 40+ formats and processing
+  500‑page documents in under 5 seconds.
 og_image_alt: Screenshot of GroupDocs.Editor API documentation showing .NET and Java
   editing features
-og_title: GroupDocs.Editor API – Document editing for .NET & Java
+og_title: GroupDocs.Editor API – document editing for .NET & Java
 schemas:
 - author: GroupDocs
-  dateModified: '2026-10-22'
+  dateModified: '2026-12-21'
   description: Discover the GroupDocs.Editor API, a leading document editing API for
     .NET & Java that enables fast PDF conversion, Word editing, and secure processing.
-  headline: GroupDocs.Editor API – Document editing for .NET & Java
+  headline: GroupDocs.Editor API – document editing for .NET & Java
   type: TechArticle
 - questions:
   - answer: GroupDocs.Editor supports 40+ formats, including DOCX, DOC, XLSX, XLS,
@@ -48,13 +48,13 @@ tags:
 - .NET document editing
 - Java document editing
 - document conversion
-title: GroupDocs.Editor API – Document editing for .NET & Java
+title: GroupDocs.Editor API – document editing for .NET & Java
 type: docs
 url: /
 weight: 11
 ---
 
-# GroupDocs.Editor API – Document editing for .NET & Java
+# GroupDocs.Editor API – document editing for .NET & Java
 
 Welcome to the comprehensive **GroupDocs.Editor API** documentation and tutorials hub! Whether you're a seasoned developer or just getting started, this central resource gives you everything you need to integrate high‑fidelity document editing, conversion, and processing into your .NET and Java applications. The GroupDocs.Editor API lets you load, edit, and save documents without Microsoft Office or Adobe Acrobat, making it ideal for cloud‑first and on‑premise solutions.
 
@@ -66,7 +66,7 @@ Welcome to the comprehensive **GroupDocs.Editor API** documentation and tutorial
 - **Is the API secure?** Yes – it offers password protection, encryption, and granular permission handling out of the box.
 
 ## What is the GroupDocs.Editor API?
-The `GroupDocs.Editor API` is a document editing API that lets developers programmatically load, modify, and save a broad spectrum of file types without requiring Microsoft Office or Adobe Acrobat. It handles document conversion, preserves layout, and supports advanced features such as form fields and encryption, all through a single, consistent object model.
+The `GroupDocs.Editor API` is a document editing API that lets developers programmatically load, modify, and save a broad spectrum of file types without Microsoft Office or Adobe Acrobat. It converts documents to editable HTML, preserves layout fidelity, and supports form fields, encryption, and permission management through a single, consistent object model.
 
 ## Why choose the GroupDocs.Editor API?
 GroupDocs.Editor processes **500‑page documents in under 5 seconds** on standard server hardware and supports **40+** file formats—including classic Office files, PDFs, XML, plain text, and delimited formats. The API eliminates the need for costly third‑party software, offers built‑in security (password protection, encryption, and permission control), and works consistently across Windows, Linux, and macOS, ensuring you can deliver a reliable editing experience to any user base.
@@ -132,6 +132,18 @@ GroupDocs.Editor for Java delivers robust document editing capabilities for Java
 - [**Advanced Features Tutorials**](./java/advanced-features/) – expert techniques  
 - [**Licensing and Configuration**](./java/licensing-configuration/) – deployment guidance  
 
+## How does the API handle large files?
+
+The API streams content and avoids loading the entire document into memory, allowing you to process multi‑hundred‑page PDFs and Office files with less than 200 MB RAM usage. This design ensures stable performance even in high‑concurrency server environments.
+
+## How to integrate GroupDocs.Editor API in .NET?
+
+Add the NuGet package `GroupDocs.Editor.NET` to your project, instantiate the `Editor` class with a file stream, call `Edit` to obtain editable HTML, modify the HTML as needed, then use `Save` to write the changes back. No additional Office installations are required, and the entire workflow can be performed within a single HTTP request for web‑based editors.
+
+## How to integrate GroupDocs.Editor API in Java?
+
+Include the Maven artifact `com.groupdocs:groupdocs-editor` in your `pom.xml`, create an `Editor` instance passing a `java.io.InputStream`, invoke `edit()` to receive an `EditableDocument`, modify the HTML payload, and finally call `save()` to persist the edited document. The Java library follows the same streaming principles as the .NET version, guaranteeing low memory footprints.
+
 ## Common use cases
 - **Content management systems** – implement document editing in CMS platforms  
 - **Document automation** – automate document generation and processing  
@@ -169,6 +181,6 @@ A: Begin with our [Quick Start Guide](./net/quick-start-guide/) or download a fr
 
 ---
 
-**Last updated:** 2026-10-22  
-**Tested with:** GroupDocs.Editor latest release (2026)  
+**Last Updated:** 2026-12-21  
+**Tested With:** GroupDocs.Editor latest release (2026)  
 **Author:** GroupDocs

@@ -1,9 +1,9 @@
 ---
 additionalTitle: GroupDocs API References | Document Editing Solutions
-date: 2026-10-22
-description: Scopri GroupDocs.Editor API, una delle principali API per la modifica
-  di documenti per .NET e Java che consente una rapida conversione PDF, la modifica
-  di Word e l'elaborazione sicura.
+date: 2026-12-21
+description: Scopri GroupDocs.Editor API, una delle principali API di modifica documenti
+  per .NET e Java che consente conversione rapida di PDF, modifica di Word e elaborazione
+  sicura.
 is_root: true
 keywords:
 - GroupDocs.Editor API
@@ -11,20 +11,20 @@ keywords:
 - convert PDF
 - .NET document editing
 - Java document editing
-lastmod: 2026-10-22
-linktitle: Guide e Documentazione di GroupDocs.Editor
-og_description: GroupDocs.Editor API consente una modifica di documenti ad alta fedeltà,
+lastmod: 2026-12-21
+linktitle: Tutorial e Documentazione di GroupDocs.Editor
+og_description: GroupDocs.Editor API consente modifiche di documenti ad alta fedeltà,
   conversione e elaborazione sicura per sviluppatori .NET e Java, supportando oltre
-  40 formati e una gestione rapida di documenti fino a 500 pagine.
+  40 formati e l'elaborazione di documenti di 500 pagine in meno di 5 secondi.
 og_image_alt: Screenshot of GroupDocs.Editor API documentation showing .NET and Java
   editing features
-og_title: GroupDocs.Editor API – Modifica di documenti per .NET e Java
+og_title: GroupDocs.Editor API – modifica di documenti per .NET e Java
 schemas:
 - author: GroupDocs
-  dateModified: '2026-10-22'
+  dateModified: '2026-12-21'
   description: Discover the GroupDocs.Editor API, a leading document editing API for
     .NET & Java that enables fast PDF conversion, Word editing, and secure processing.
-  headline: GroupDocs.Editor API – Document editing for .NET & Java
+  headline: GroupDocs.Editor API – document editing for .NET & Java
   type: TechArticle
 - questions:
   - answer: GroupDocs.Editor supports 40+ formats, including DOCX, DOC, XLSX, XLS,
@@ -49,37 +49,37 @@ tags:
 - .NET document editing
 - Java document editing
 - document conversion
-title: GroupDocs.Editor API – Modifica di documenti per .NET e Java
+title: GroupDocs.Editor API – modifica di documenti per .NET e Java
 type: docs
 url: /it/
 weight: 11
 ---
 
-# GroupDocs.Editor API – Modifica di documenti per .NET e Java
+# GroupDocs.Editor API – modifica di documenti per .NET e Java
 
-Benvenuti al completo hub di documentazione e tutorial della **GroupDocs.Editor API**! Che siate sviluppatori esperti o alle prime armi, questa risorsa centrale vi fornisce tutto il necessario per integrare la modifica, la conversione e l'elaborazione di documenti ad alta fedeltà nelle vostre applicazioni .NET e Java. La GroupDocs.Editor API consente di caricare, modificare e salvare i documenti senza Microsoft Office o Adobe Acrobat, rendendola ideale per soluzioni cloud‑first e on‑premise.
+Benvenuti al completo hub di documentazione e tutorial della **GroupDocs.Editor API**! Che siate sviluppatori esperti o alle prime armi, questa risorsa centrale vi fornisce tutto il necessario per integrare la modifica, la conversione e l'elaborazione di documenti ad alta fedeltà nelle vostre applicazioni .NET e Java. La GroupDocs.Editor API consente di caricare, modificare e salvare documenti senza Microsoft Office o Adobe Acrobat, rendendola ideale per soluzioni cloud‑first e on‑premise.
 
 ## Risposte rapide
-- **Cosa fa GroupDocs.Editor API?** Carica i documenti, li converte in HTML modificabile, consente di modificare il contenuto e salva nuovamente nel formato originale preservando il layout.  
+- **Cosa fa la GroupDocs.Editor API?** Carica i documenti, li converte in HTML modificabile, consente di modificare il contenuto e salva nuovamente nel formato originale mantenendo la disposizione.  
 - **Quali piattaforme sono supportate?** Windows, Linux e macOS per .NET 6+ e Java 8+.  
-- **È necessario avere Office installato?** Non è richiesta alcuna installazione esterna di Office o Acrobat.  
-- **Quanti formati di file sono supportati?** Oltre 40 formati di input e output, tra cui DOCX, XLSX, PPTX, PDF, HTML, XML, TXT e CSV.  
-- **L'API è sicura?** Sì – offre protezione con password, crittografia e gestione granulare delle autorizzazioni già pronta all'uso.
+- **È necessario installare Office?** Non è richiesta alcuna installazione esterna di Office o Acrobat.  
+- **Quanti formati di file sono supportati?** Oltre 40 formati di input e output, inclusi DOCX, XLSX, PPTX, PDF, HTML, XML, TXT e CSV.  
+- **L'API è sicura?** Sì – offre protezione con password, crittografia e gestione granulare dei permessi fin da subito.
 
 ## Cos'è la GroupDocs.Editor API?
-`GroupDocs.Editor API` è un'API di modifica dei documenti che consente agli sviluppatori di caricare, modificare e salvare programmaticamente un'ampia gamma di tipi di file senza richiedere Microsoft Office o Adobe Acrobat. Gestisce la conversione dei documenti, preserva il layout e supporta funzionalità avanzate come campi modulo e crittografia, tutto tramite un unico modello di oggetti coerente.
+`GroupDocs.Editor API` è un'API di modifica dei documenti che consente agli sviluppatori di caricare, modificare e salvare programmaticamente un'ampia gamma di tipi di file senza Microsoft Office o Adobe Acrobat. Converte i documenti in HTML modificabile, preserva la fedeltà del layout e supporta campi modulo, crittografia e gestione dei permessi tramite un unico modello di oggetti coerente.
 
 ## Perché scegliere la GroupDocs.Editor API?
-GroupDocs.Editor elabora **documenti di 500 pagine in meno di 5 secondi** su hardware server standard e supporta **oltre 40** formati di file — inclusi i classici file Office, PDF, XML, testo semplice e formati delimitati. L'API elimina la necessità di costosi software di terze parti, offre sicurezza integrata (protezione con password, crittografia e controllo delle autorizzazioni) e funziona in modo coerente su Windows, Linux e macOS, garantendo di poter offrire un'esperienza di modifica affidabile a qualsiasi base di utenti.
+GroupDocs.Editor elabora **documenti da 500 pagine in meno di 5 secondi** su hardware server standard e supporta **oltre 40** formati di file — inclusi i tradizionali file Office, PDF, XML, testo semplice e formati delimitati. L'API elimina la necessità di costosi software di terze parti, offre sicurezza integrata (protezione con password, crittografia e controllo dei permessi) e funziona in modo coerente su Windows, Linux e macOS, garantendo di fornire un'esperienza di modifica affidabile a qualsiasi base di utenti.
 
-## Chi può trarne beneficio?
-La GroupDocs.Editor API è utile per gli sviluppatori di CMS che creano editor integrati, gli ingegneri di automazione che necessitano di generazione batch di documenti, i team aziendali che richiedono elaborazione sicura lato server, i fornitori SaaS che offrono modifica collaborativa e le soluzioni di reporting che generano o modificano PDF, fogli di calcolo e presentazioni al volo.
+## Chi può trarre vantaggio?
+La GroupDocs.Editor API è utile per gli sviluppatori CMS che creano editor integrati, gli ingegneri di automazione che necessitano di generazione batch di documenti, i team aziendali che richiedono elaborazione sicura lato server, i fornitori SaaS che offrono modifica collaborativa e le soluzioni di reporting che generano o modificano PDF, fogli di calcolo e presentazioni al volo.
 
 ## Inizia con GroupDocs.Editor
 
 ### [Tutorial di GroupDocs.Editor per .NET](./net/)
 
-GroupDocs.Editor per .NET consente agli sviluppatori di creare, modificare e convertire documenti con precisione ed efficienza. L'API .NET supporta tutti i principali formati di documento e offre capacità di modifica avanzate senza dipendenze esterne.
+GroupDocs.Editor per .NET consente agli sviluppatori di creare, modificare e convertire documenti con precisione ed efficienza. L'API .NET supporta tutti i principali formati di documento e offre funzionalità avanzate di modifica senza dipendenze esterne.
 
 #### Caratteristiche principali per .NET
 - Pipeline completa di modifica dei documenti con conversione HTML  
@@ -89,16 +89,16 @@ GroupDocs.Editor per .NET consente agli sviluppatori di creare, modificare e con
 - Elaborazione sicura dei documenti con opzioni di crittografia  
 
 #### Categorie di tutorial .NET
-- [**Gestione CSS**](./net/css-handling/) – padroneggia la manipolazione di CSS per una stilizzazione perfetta del documento  
-- [**Recupero Contenuto HTML**](./net/html-content-retrieval/) – estrai e processa il contenuto HTML in modo efficiente  
+- [**Gestione CSS**](./net/css-handling/) – padroneggia la manipolazione CSS per una stilizzazione perfetta dei documenti  
+- [**Recupero Contenuto HTML**](./net/html-content-retrieval/) – estrai e elabora il contenuto HTML in modo efficiente  
 - [**Gestione Campi Modulo**](./net/form-field-management/) – controlla gli elementi interattivi del modulo  
 - [**Elaborazione Documenti**](./net/document-processing/) – tecniche fondamentali di manipolazione dei documenti  
-- [**Guida Rapida**](./net/quick-start-guide/) – inizia a lavorare in pochi minuti  
+- [**Guida Rapida**](./net/quick-start-guide/) – avvia tutto in pochi minuti  
 - [**Caricamento Documenti**](./net/document-loading/) – carica documenti da varie fonti  
 - [**Modifica Documenti**](./net/document-editing/) – modifica il contenuto e la struttura del documento  
-- [**Manipolazione HTML**](./net/html-manipulation/) – elaborazione HTML avanzata  
-- [**Documenti di Elaborazione Testi**](./net/word-processing-documents/) – tutorial di modifica per DOCX, DOC, RTF  
-- [**Documenti di Foglio di Calcolo**](./net/spreadsheet-documents/) – guide per la manipolazione di file Excel  
+- [**Manipolazione HTML**](./net/html-manipulation/) – elaborazione avanzata di HTML  
+- [**Documenti di Elaborazione Testi**](./net/word-processing-documents/) – tutorial di modifica DOCX, DOC, RTF  
+- [**Documenti di Foglio di Calcolo**](./net/spreadsheet-documents/) – guide alla manipolazione di file Excel  
 - [**Documenti di Presentazione**](./net/presentation-documents/) – tecniche di modifica PowerPoint  
 - [**Documenti PDF**](./net/pdf-documents/) – creazione e modifica di PDF  
 - [**Documenti XML**](./net/xml-documents/) – elaborazione e conversione XML  
@@ -111,13 +111,13 @@ GroupDocs.Editor per .NET consente agli sviluppatori di creare, modificare e con
 
 ### [Tutorial di GroupDocs.Editor per Java](./java/)
 
-GroupDocs.Editor per Java offre robuste capacità di modifica dei documenti per le applicazioni Java. L'API Java consente una manipolazione fluida dei documenti su più piattaforme, rendendola ideale per soluzioni a livello enterprise e applicazioni web.
+GroupDocs.Editor per Java offre potenti capacità di modifica dei documenti per le applicazioni Java. L'API Java consente una manipolazione fluida dei documenti su più piattaforme, rendendola ideale per soluzioni di livello enterprise e applicazioni web.
 
 #### Caratteristiche principali per Java
 - Soluzione di modifica dei documenti indipendente dalla piattaforma  
 - Supporto completo dei formati per tutti i tipi di documenti aziendali  
 - Elaborazione sicura con crittografia e controllo degli accessi  
-- Estrazione delle risorse e ottimizzazione dei contenuti  
+- Estrazione delle risorse e ottimizzazione del contenuto  
 - Motore di elaborazione dei documenti ad alte prestazioni  
 
 #### Categorie di tutorial Java
@@ -130,31 +130,40 @@ GroupDocs.Editor per Java offre robuste capacità di modifica dei documenti per 
 - [**Modifica Testo Semplice e DSV**](./java/plain-text-dsv-documents/) – gestione di file di testo  
 - [**Modifica Documenti XML**](./java/xml-documents/) – tecniche di elaborazione XML  
 - [**Modifica Campi Modulo**](./java/form-fields/) – gestione di moduli interattivi  
-- [**Tutorial di Funzionalità Avanzate**](./java/advanced-features/) – tecniche esperte  
+- [**Tutorial Funzionalità Avanzate**](./java/advanced-features/) – tecniche esperte  
 - [**Licenze e Configurazione**](./java/licensing-configuration/) – guida al deployment  
 
+## Come gestisce l'API i file di grandi dimensioni?
+L'API trasmette in streaming il contenuto ed evita di caricare l'intero documento in memoria, consentendo di elaborare PDF e file Office di centinaia di pagine con un utilizzo di RAM inferiore a 200 MB. Questo design garantisce prestazioni stabili anche in ambienti server ad alta concorrenza.
+
+## Come integrare la GroupDocs.Editor API in .NET?
+Aggiungi il pacchetto NuGet `GroupDocs.Editor.NET` al tuo progetto, istanzia la classe `Editor` con uno stream di file, chiama `Edit` per ottenere HTML modificabile, modifica l'HTML secondo necessità, quindi utilizza `Save` per scrivere le modifiche. Non sono necessarie installazioni aggiuntive di Office, e l'intero flusso di lavoro può essere eseguito all'interno di una singola richiesta HTTP per editor basati sul web.
+
+## Come integrare la GroupDocs.Editor API in Java?
+Includi l'artifact Maven `com.groupdocs:groupdocs-editor` nel tuo `pom.xml`, crea un'istanza `Editor` passando un `java.io.InputStream`, invoca `edit()` per ricevere un `EditableDocument`, modifica il payload HTML e infine chiama `save()` per persistere il documento modificato. La libreria Java segue gli stessi principi di streaming della versione .NET, garantendo un basso consumo di memoria.
+
 ## Casi d'uso comuni
-- **Sistemi di gestione dei contenuti** – implementa la modifica dei documenti nelle piattaforme CMS  
-- **Automazione dei documenti** – automatizza la generazione e l'elaborazione dei documenti  
-- **Modifica collaborativa** – consente la collaborazione su documenti da più utenti  
-- **Conversione di formati** – converte tra formati di documento con alta fedeltà  
-- **Assemblaggio di documenti** – crea documenti complessi da più fonti  
-- **Soluzioni di reporting** – genera e modifica report programmaticamente  
-- **Editor di documenti basati sul web** – costruisci soluzioni di modifica online personalizzate  
+- **Sistemi di gestione dei contenuti** – implementare la modifica dei documenti nelle piattaforme CMS  
+- **Automazione dei documenti** – automatizzare la generazione e l'elaborazione dei documenti  
+- **Modifica collaborativa** – abilitare la collaborazione su documenti da più utenti  
+- **Conversione di formati** – convertire tra formati di documento con alta fedeltà  
+- **Assemblaggio di documenti** – creare documenti complessi da più fonti  
+- **Soluzioni di reporting** – generare e modificare report in modo programmatico  
+- **Editor di documenti basati sul web** – costruire soluzioni di modifica online personalizzate  
 
 ## Domande frequenti
 
 **Q: Quali formati di documento sono supportati?**  
-A: GroupDocs.Editor supporta oltre 40 formati, tra cui DOCX, DOC, XLSX, XLS, PPTX, PPT, PDF, HTML, XML, RTF, ODT, ODS, ODP, TXT, CSV e molti altri.
+A: GroupDocs.Editor supporta oltre 40 formati, inclusi DOCX, DOC, XLSX, XLS, PPTX, PPT, PDF, HTML, XML, RTF, ODT, ODS, ODP, TXT, CSV e molti altri.
 
-**Q: È necessario avere Microsoft Office installato?**  
+**Q: È necessario installare Microsoft Office?**  
 A: No, GroupDocs.Editor funziona in modo indipendente senza richiedere Microsoft Office o altre applicazioni esterne.
 
-**Q: Posso implementare GroupDocs.Editor nelle applicazioni web?**  
+**Q: Posso implementare GroupDocs.Editor in applicazioni web?**  
 A: Assolutamente! GroupDocs.Editor è perfetto per le applicazioni web, consentendo di creare soluzioni di modifica di documenti basate sul browser.
 
-**Q: GroupDocs.Editor è sicura?**  
-A: Sì, l'API include protezione con password, crittografia e gestione delle autorizzazioni per mantenere i documenti al sicuro.
+**Q: GroupDocs.Editor è sicuro?**  
+A: Sì, l'API include protezione con password, crittografia e gestione dei permessi per mantenere i documenti al sicuro.
 
 **Q: Come posso iniziare rapidamente?**  
 A: Inizia con la nostra [Guida Rapida](./net/quick-start-guide/) o scarica una prova gratuita dal [sito GroupDocs](https://products.groupdocs.com/editor/).
@@ -164,12 +173,12 @@ A: Inizia con la nostra [Guida Rapida](./net/quick-start-guide/) o scarica una p
 - [Riferimento API](https://apireference.groupdocs.com/editor)
 - [Esempi su GitHub](https://github.com/groupdocs-editor)
 - [Forum di Supporto Gratuito](https://forum.groupdocs.com/c/editor)
-- [Helpdesk di Supporto a Pagamento](https://helpdesk.groupdocs.com/)
+- [Helpdesk Supporto a Pagamento](https://helpdesk.groupdocs.com/)
 - [Blog](https://blog.groupdocs.com/category/editor/)
 - [Webinar di Formazione Gratuiti](https://groupdocs.com/webinars)
 
 ---
 
-**Last updated:** 2026-10-22  
-**Testato con:** GroupDocs.Editor latest release (2026)  
-**Autore:** GroupDocs
+**Last Updated:** 2026-12-21  
+**Tested With:** GroupDocs.Editor latest release (2026)  
+**Author:** GroupDocs
